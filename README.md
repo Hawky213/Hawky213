@@ -18,5 +18,3 @@ J'ai une première expérience en support informatique chez KPMG (mai à août 2
 - **Langages :** Python, Java, C, C++, JavaScript, HTML/CSS, notions de SQL
 - **Web :** React, API
 - **Systèmes et outils :** Git, Windows, Linux, réseau
-
-J'utilise des outils d'IA pour développer et je l'indique dans mes projets.
