@@ -6,6 +6,7 @@ J'ai une première expérience en support informatique chez KPMG (mai à août 2
 
 ## Projets
 
+- **[Vigie](https://github.com/Hawky213/vigie)** : détecte en direct les attaques par mots de passe ([démo](https://vigie-detection.netlify.app)). Python, FastAPI, SQL, React, Docker.
 - **[Relais](https://github.com/Hawky213/Relais)** : client Git en français pour Windows. Go, React, TypeScript.
 - **[AVREL Studio](https://github.com/Hawky213/avrel-studio)** : portfolio de sites animés ([voir](https://avrel-studio.netlify.app)). HTML, CSS, JavaScript.
 - **[Moins Une](https://github.com/Hawky213/moins-une)** : une montre qui s'ouvre au défilement ([voir](https://moins-une-horlogerie.netlify.app)). JavaScript, Blender.
